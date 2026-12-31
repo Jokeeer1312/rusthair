@@ -1,61 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
-  <title id="title">RustHair — mirilla FPS ultraligera</title>
-  <desc id="desc">Una mirilla cian y naranja sobre una interfaz oscura, junto al nombre RustHair y sus tecnologías Rust y Win32.</desc>
-  <defs>
-    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
-      <stop stop-color="#111c2a"/>
-      <stop offset="1" stop-color="#0b1019"/>
-    </linearGradient>
-    <linearGradient id="rust" x1="0" y1="0" x2="1" y2="1">
-      <stop stop-color="#ffad70"/>
-      <stop offset="1" stop-color="#f05a35"/>
-    </linearGradient>
-    <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1">
-      <stop stop-color="#9bfaff"/>
-      <stop offset="1" stop-color="#35c9e6"/>
-    </linearGradient>
-    <radialGradient id="glow">
-      <stop stop-color="#19b9d5" stop-opacity=".16"/>
-      <stop offset="1" stop-color="#19b9d5" stop-opacity="0"/>
-    </radialGradient>
-    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M32 0H0v32" fill="none" stroke="#9bb4cc" stroke-opacity=".055"/>
-    </pattern>
-  </defs>
-  <rect width="1200" height="360" rx="32" fill="url(#background)"/>
-  <rect width="1200" height="360" rx="32" fill="url(#grid)"/>
-  <ellipse cx="260" cy="180" rx="255" ry="230" fill="url(#glow)"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 280" role="img" aria-labelledby="title desc">
+  <title id="title">RustHair</title>
+  <desc id="desc">Logotipo de RustHair con una mirilla cian y naranja sobre fondo oscuro.</desc>
+  <rect width="920" height="280" rx="28" fill="#101722"/>
 
-  <rect x="38" y="38" width="350" height="284" rx="24" fill="#121e2c" stroke="#29394a" stroke-width="2"/>
-  <path d="M62 65h50" stroke="url(#rust)" stroke-width="4" stroke-linecap="round"/>
-  <circle cx="130" cy="65" r="3" fill="#63788d"/>
-  <circle cx="146" cy="65" r="3" fill="#63788d"/>
-  <circle cx="162" cy="65" r="3" fill="#63788d"/>
-  <circle cx="213" cy="180" r="104" fill="none" stroke="#304254" stroke-width="2"/>
-  <circle cx="213" cy="180" r="72" fill="none" stroke="#213649" stroke-width="2" stroke-dasharray="3 9"/>
-  <g fill="none" stroke="url(#cyan)" stroke-linecap="round" stroke-width="9">
-    <path d="M213 111v39m0 60v39M144 180h39m60 0h39"/>
+  <circle cx="140" cy="140" r="96" fill="#151f2b" stroke="#29394a" stroke-width="2"/>
+  <circle cx="140" cy="140" r="72" fill="none" stroke="#263b4d" stroke-width="2"/>
+  <g fill="none" stroke="#6fe7ef" stroke-linecap="round" stroke-width="8">
+    <path d="M140 79v39m0 44v39M79 140h39m44 0h39"/>
   </g>
-  <g fill="none" stroke="url(#rust)" stroke-linecap="round" stroke-width="5">
-    <path d="M213 94v9m0 154v9M127 180h9m154 0h9"/>
+  <g fill="none" stroke="#f08049" stroke-linecap="round" stroke-width="4">
+    <path d="M140 34v12m0 188v12M34 140h12m188 0h12"/>
   </g>
-  <circle cx="213" cy="180" r="12" fill="#101722" stroke="url(#rust)" stroke-width="4"/>
-  <circle cx="213" cy="180" r="3" fill="#f3f6fa"/>
-  <path d="M67 277h292" stroke="#29394a"/>
-  <circle cx="80" cy="299" r="4" fill="#52d8dc"/>
-  <text x="94" y="304" fill="#9baabd" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="2">PRECISIÓN PIXEL A PIXEL</text>
+  <circle cx="140" cy="140" r="7" fill="#f08049"/>
 
-  <path d="M438 74v212" stroke="#29394a" stroke-width="2"/>
-  <path d="M438 112v72" stroke="url(#rust)" stroke-width="4" stroke-linecap="round"/>
-  <text x="486" y="166" fill="#f3f6fa" font-family="Segoe UI, Arial, sans-serif" font-size="82" font-weight="700" letter-spacing="-3">Rust<tspan fill="url(#rust)">Hair</tspan></text>
-  <text x="492" y="211" fill="#c1ccda" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="500" letter-spacing=".5">Mirilla FPS ultraligera para Windows</text>
-  <g font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1.5">
-    <rect x="490" y="244" width="104" height="34" rx="17" fill="#182838" stroke="#30475a"/>
-    <text x="542" y="266" fill="#a8f5f4" text-anchor="middle">RUST</text>
-    <rect x="606" y="244" width="104" height="34" rx="17" fill="#182838" stroke="#30475a"/>
-    <text x="658" y="266" fill="#a8f5f4" text-anchor="middle">WIN32</text>
-    <rect x="722" y="244" width="190" height="34" rx="17" fill="#261d20" stroke="#654035"/>
-    <text x="817" y="266" fill="#ffad70" text-anchor="middle">0 DEPENDENCIAS</text>
-  </g>
-  <text x="1148" y="304" fill="#62758a" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="2" text-anchor="end">HECHO PARA APUNTAR</text>
+  <path d="M300 75h4v130h-4z" fill="#f08049"/>
+  <text x="342" y="146" fill="#f3f6fa" font-family="Segoe UI, Arial, sans-serif" font-size="76" font-weight="700" letter-spacing="-2">Rust<tspan fill="#f08049">Hair</tspan></text>
+  <text x="347" y="190" fill="#9baabd" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="600" letter-spacing="3">OVERLAY FPS PARA WINDOWS</text>
 </svg>
