@@ -1,7 +1,7 @@
 # RustHair — Mirilla FPS ultraligera en Rust
 
 <p align="center">
-  <img src="assets/rusthair-logo.svg" alt="Logo de RustHair: engranaje naranja y mirilla cian" width="720">
+  <img src="assets/rusthair-logo.svg" alt="RustHair: mirilla FPS cian y naranja, desarrollada con Rust y Win32" width="720">
 </p>
 
 Overlay de mirillas para juegos FPS escrito en **Rust puro + Win32 API**, con **0 dependencias externas**.
